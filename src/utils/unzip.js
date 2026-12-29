@@ -19,7 +19,9 @@ async function unzipAndRename({ zipFilePath, extractToPath, newName }) {
 
     // Unzip the file
     const zip = new AdmZip(zipFilePath);
-    zip.extractAllTo(extractToPath, true);
+    // The third argument keeps the permissions stored in the archive; without it
+    // chrome and chromedriver are not executable on Linux and macOS
+    zip.extractAllTo(extractToPath, true, true);
     console.log(`Files extracted to ${extractToPath}`);
 
     // Get the extracted items

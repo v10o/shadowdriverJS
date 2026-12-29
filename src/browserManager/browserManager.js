@@ -40,7 +40,9 @@ async function _manager(_name) {
         });
         
         // Initialize the browser with custom Chrome options and driver path
-        _local_browser_init = new Builder()
+        // chromedriver creates ./chromedriver.log while the driver is starting,
+        // so the browser has to be up before the log is read
+        _local_browser_init = await new Builder()
           .forBrowser("chrome")
           .setChromeOptions(chromeOptions)
           .setChromeService(
