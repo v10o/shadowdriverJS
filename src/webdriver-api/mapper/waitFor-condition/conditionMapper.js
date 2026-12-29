@@ -17,17 +17,17 @@ const conditionMapper = {
         // Mapping for 'elementIsVisible'isDisplayed
         elementIsVisible: ["elementIsVisible", "isVisible", "visible", "visible", "elementIsVisible", "isVisible", "visible", "only when visible", "isPresent", "present", "present", "only when present", "isDisplayed", "displayed", "displayed", "displayed", "", "displayed", "displayed", "only when displayed"],
         
-        // Mapping for 'elementSelected'
-        elementSelected: ["elementSelected", "selected", "selected", "selected", "elementSelected", "selected", "selected", "only when selected"],
-        
-        // Mapping for 'elementNotEnabled'
-        elementNotEnabled: ["elementNotEnabled", "disabled", "disabled", "disabled", "elementNotEnabled", "disabled", "disabled", "only when disabled"],
+        // Mapping for 'elementIsSelected'
+        elementIsSelected: ["elementIsSelected", "elementSelected", "selected", "only when selected"],
+
+        // Mapping for 'elementIsDisabled'
+        elementIsDisabled: ["elementIsDisabled", "elementNotEnabled", "disabled", "only when disabled"],
         
         // Mapping for 'elementIsNotVisible'
         elementIsNotVisible: ["isNotPresent", "not present", "not present", "not present", "isNotPresent", "not present", "not present", "only when not present", "elementIsNotVisible", "isNotVisible", "not visible", "not visible", "elementIsNotVisible", "isNotVisible", "not visible", "only when not visible"],
         
-        // Mapping for 'elementNotSelected'
-        elementNotSelected: ["elementNotSelected", "not selected", "not selected", "not selected", "elementNotSelected", "not selected", "not selected", "only when not selected"],
+        // Mapping for 'elementIsNotSelected'
+        elementIsNotSelected: ["elementIsNotSelected", "elementNotSelected", "not selected", "only when not selected"],
     },
 
     /**
